@@ -56,11 +56,12 @@
 <h2>Permissions</h2>
 <ul>
   <li><strong>Bluetooth, Nearby devices, Wi-Fi</strong>: to find and connect to nearby phones.</li>
-  <li><strong>Location</strong> (Android 12 and older, or when a phone's Nearby service requires it): Android requires it for Bluetooth/Wi-Fi scanning. MeshLink reads your location only if you choose "Include my location" when sending an SOS alert: it is read once, at that moment, and sent inside the alert to nearby MeshLink users. It is never sent to us or anyone else, and never tracked in the background.</li>
+  <li><strong>Location</strong>: on Android 12 and older, or when a phone's Nearby service requires it, Android requires this permission for Bluetooth/Wi-Fi scanning. MeshLink reads your location only when you ask it to: when you include it in an SOS alert (sent inside the alert to nearby MeshLink users), when you send it in a chat (sent encrypted to that chat), or when you update your location under "People around" to see how far away people are (it stays on your phone). It is read at that moment only, never sent to us or to advertisers by MeshLink, and never tracked in the background.</li>
   <li><strong>Camera</strong> (optional): to scan contact QR codes, and during a video call while you have the camera on. Call video goes encrypted straight to the other phone and is never recorded or saved.</li>
   <li><strong>Microphone</strong> (optional): while you record a voice message or are on a call. Voice messages are encrypted and sent like any other message; call audio goes encrypted straight to the other phone and is never recorded. Nothing is recorded in the background.</li>
   <li><strong>Notifications</strong>: to show new messages and that the mesh or sharing is running.</li>
   <li><strong>Documents</strong>: only files you pick with the system file picker, to send them to one person.</li>
+  <li><strong>Find a friend</strong>: if a contact asks to find you and you agree, your phone sends out a random Bluetooth code for up to 10 minutes so their phone can estimate how near you are. The code holds nothing about you, is made new each time, and you can stop it at any time. Android requires the location permission to measure Bluetooth signals; your location is not read for this.</li>
   <li><strong>Photos and videos</strong>: only the ones you pick with the system picker, to send them. Photos are re-encoded, which removes location and camera details.</li>
 </ul>
 
